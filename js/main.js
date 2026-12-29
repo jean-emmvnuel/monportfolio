@@ -460,7 +460,7 @@
   const LV = {
     adv: L("avancé", "advanced"), solid: L("solide", "proficient"), basic: L("bases", "basic"),
     used: L("pratiqué", "hands-on"), learn: L("en apprentissage", "learning"), soon: L("à venir", "planned"),
-    ok: L("acquis", "proficient"), goal: L("objectif DevSecOps", "DevSecOps goal"),
+    ok: L("acquis", "proficient"), goal: L("cap cyber", "cyber goal"),
   };
   const SKILLS = {
     backend: [
@@ -505,14 +505,14 @@
     ],
   };
   const SKILL_NOTES = {
-    backend: L("Ce que je <b>maîtrise et pratique</b> déjà, en projet comme en entreprise.",
-      "What I have <b>already mastered and use</b>, in projects and at work."),
+    backend: L("Mon socle technique, pratiqué <b>au quotidien</b> en projet comme en entreprise.",
+      "My core stack, used <b>every day</b> in projects and at work."),
     lang: L("Les autres langages et outils que j'utilise, du front-end à l'<b>IoT</b>.",
       "Other languages and tools I use, from front-end to <b>IoT</b>."),
-    devops: L("Compétences <b>en cours d'acquisition</b> dans le cadre de ma spécialisation DevOps. Je ne les ai pas encore utilisées en production.",
-      "Skills I'm <b>currently learning</b> as part of my move into DevOps. I haven't used them in production yet."),
-    sec: L("La sécurité des API est <b>acquise</b>. Le reste est mon <b>objectif DevSecOps</b>, pas encore une compétence.",
-      "API security is a <b>skill I have</b>. The rest is my <b>DevSecOps goal</b>, not yet a skill."),
+    devops: L("Outils <b>en cours d'apprentissage</b> pour mieux déployer et automatiser mes applications.",
+      "Tools I'm <b>actively learning</b> to better deploy and automate my applications."),
+    sec: L("La sécurité des API est déjà dans ma pratique. Le reste alimente ma <b>progression en cybersécurité</b>.",
+      "API security is already part of my practice. The rest drives my <b>growth in cybersecurity</b>."),
   };
   (function skills() {
     const grid = $("#skillGrid"), tabs = $$("#skillTabs button"), pill = $("#tabPill");
@@ -554,64 +554,7 @@
      Sans `img`, la carte affiche « Aperçu à venir » jusqu'à ce que la capture soit ajoutée. */
   const PROJECTS = [
     {
-      cat: L("réseau social · humour ivoirien", "social network · Ivorian humor"), title: "On Bade", url: "onbade.com",
-      live: "https://www.onbade.com/", img: "assets/projects/onbade.jpg", collab: true,
-      desc: L("Réseau social installable (PWA) pour raconter ses galères du quotidien en mode bading : publications avec images et stickers, likes, commentaires, rebades et publication anonyme.",
-        "Installable social web app (PWA) for sharing everyday mishaps, Ivorian style: posts with images and stickers, likes, comments, rebades (reposts) and anonymous posting."),
-      tags: ["React JS", "Next.js", "PostgreSQL", "Resend"], glow: "rgba(152, 16, 230,.3)",
-      roles: [
-        L("L'interface : fil d'actualité, publications avec images et stickers, likes et commentaires.", "The interface: feed, posts with images and stickers, likes and comments."),
-        L("Le framework full-stack : rendu des pages, routes API côté serveur et version installable (PWA).", "The full-stack framework: page rendering, server-side API routes and the installable app (PWA)."),
-        L("La base de données : comptes, publications, likes, commentaires et rebades.", "The database: accounts, posts, likes, comments and rebades."),
-        L("L'envoi des e-mails de l'application.", "Sending the app's e-mails."),
-      ],
-    },
-    {
-      cat: L("éducation · apprentissage de java", "education · learning java"), title: "Java Quest", url: "java-quest-tan.vercel.app",
-      live: "https://java-quest-tan.vercel.app/", img: "assets/projects/java-quest.jpg",
-      desc: L("Jeu pour apprendre Java en codant : 48 niveaux organisés en missions, où l'on écrit du vrai code Java exécuté pas à pas dans le navigateur, avec un résultat visuel à chaque étape.",
-        "Game for learning Java by coding: 48 levels grouped into missions, where you write real Java code that runs step by step in the browser, with visual feedback at each step."),
-      tags: ["React JS"], glow: "rgba(59,130,246,.3)",
-      roles: [
-        L("Tout le jeu : éditeur de code, missions et niveaux, exécution du code Java pas à pas avec son rendu visuel.", "The whole game: code editor, missions and levels, step-by-step execution of the Java code with its visual output."),
-      ],
-    },
-    {
-      cat: L("cryptographie · chiffrement aes", "cryptography · aes encryption"), title: L("AES Chiffrement", "AES Encryption"), url: "aes-test.netlify.app",
-      live: "https://aes-test.netlify.app/", img: "assets/projects/aes.jpg",
-      desc: L("Site qui chiffre et déchiffre un message à partir d'une clé secrète, avec l'algorithme de chiffrement symétrique AES.",
-        "Web app that encrypts and decrypts a message with a secret key, using the AES symmetric encryption algorithm."),
-      tags: ["React JS"], glow: "rgba(152, 16, 230,.3)",
-      roles: [
-        L("L'interface et la logique : saisie du message et de la clé, chiffrement et déchiffrement AES directement dans le navigateur.", "The interface and the logic: entering the message and key, AES encryption and decryption right in the browser."),
-      ],
-    },
-    {
-      cat: L("plateforme · département informatique iua", "platform · iua computer science department"), title: L("Cours IUA", "IUA Courses"), url: "cours-redis-iua.netlify.app",
-      live: "https://cours-redis-iua.netlify.app/", img: "assets/projects/cours-iua.jpg",
-      desc: L("Plateforme qui centralise les PDF de cours du département informatique de l'IUA, classés par niveau et par filière.",
-        "Platform that centralizes course PDFs for the IUA computer science department, organized by year and program."),
-      tags: ["React JS", "Supabase (PostgreSQL)"], glow: "rgba(220,56,45,.3)",
-      roles: [
-        L("L'interface : navigation par niveau et par filière, recherche et ouverture des PDF.", "The interface: browsing by year and program, searching and opening the PDFs."),
-        L("Le backend hébergé : base de données des cours, classés par niveau et par filière.", "The hosted backend: the course database, organized by year and program."),
-      ],
-    },
-    {
-      cat: L("événementiel · billetterie", "events · ticketing"), title: "Verif Ticket", url: "verif-ticket.netlify.app",
-      live: "https://verif-ticket.netlify.app/", img: "assets/projects/verif-ticket.jpg",
-      desc: L("Système de gestion et de vérification des tickets de l'événement La Nuit de l'Aura, avec un espace protégé par authentification.",
-        "Ticket management and verification system for the La Nuit de l'Aura event, with an authentication-protected workspace."),
-      tags: ["React JS", "Supabase", "PostgreSQL", "Prisma", "NestJS"], glow: "rgba(201,168,76,.3)",
-      roles: [
-        L("L'interface : gestion des tickets, vérification à l'entrée et espace connecté.", "The interface: ticket management, check-in at the door and the signed-in workspace."),
-        L("L'hébergement de la base PostgreSQL.", "Hosting for the PostgreSQL database."),
-        L("La base de données : tickets, statut de validation et comptes.", "The database: tickets, validation status and accounts."),
-        L("L'ORM : schéma des données et requêtes typées vers PostgreSQL.", "The ORM: data schema and type-safe queries to PostgreSQL."),
-        L("L'API : création et validation des tickets, authentification et protection des routes.", "The API: creating and validating tickets, authentication and route protection."),
-      ],
-    },
-    {
+      domains: ["dev"],
       cat: L("santé · projet de fin de licence", "healthcare · final-year bachelor's project"), title: "DispoMed", url: L("dispomed · application mobile", "dispomed · mobile app"),
       live: "https://www.tiktok.com/@jean_emmvnuel667/photo/7629460772871015701", img: "assets/projects/dispomed.jpg",
       linkLabel: L("Voir la présentation sur TikTok", "See the showcase on TikTok"),
@@ -627,6 +570,59 @@
       ],
     },
     {
+      domains: ["dev", "cyber"],
+      cat: L("entreprise · djoumaf côte d'ivoire", "company · djoumaf côte d'ivoire"), title: "Djoumaf Auth", url: "auth.djoumaf.ci",
+      desc: L("Authentification à jetons d'accès courts, rafraîchis via un cookie HttpOnly sécurisé, et allègement des échanges entre front et back pour réduire la latence.",
+        "Authentication with short-lived access tokens, refreshed through a secure HttpOnly cookie, plus leaner front-end/back-end exchanges to reduce latency."),
+      tags: ["Node.js", "JWT", "Refresh tokens", L("Sécurité", "Security"), "Perf"], glow: "rgba(124,196,255,.25)",
+      roles: [
+        L("Le serveur d'authentification et de gestion des sessions.", "The authentication and session server."),
+        L("Des jetons d'accès courts, signés, pour chaque requête.", "Short-lived signed access tokens for every request."),
+        L("Le renouvellement de session via un cookie HttpOnly sécurisé.", "Session renewal through a secure HttpOnly cookie."),
+        L("Le contrôle d'accès et la protection contre le vol de session.", "Access control and protection against session hijacking."),
+        L("Des échanges allégés entre front et back pour réduire la latence.", "Leaner front-end/back-end exchanges to reduce latency."),
+      ],
+      kpi: "Auth", kpiLabel: L("tokens courts, refresh sécurisé", "short-lived tokens, secure refresh"),
+      req: `<span class="m">POST</span> <span class="u">/auth/refresh</span>
+<span class="h">Cookie: rt=••••••; HttpOnly; Secure</span>
+
+<span class="st">200 OK</span>
+{
+  <span class="k">"accessToken"</span>: <span class="s">"eyJ…"</span>,
+  <span class="k">"expiresIn"</span>: 900
+}`,
+    },
+    {
+      domains: ["dev", "cyber"],
+      cat: L("événementiel · billetterie", "events · ticketing"), title: "Verif Ticket", url: "verif-ticket.netlify.app",
+      live: "https://verif-ticket.netlify.app/", img: "assets/projects/verif-ticket.jpg",
+      desc: L("Système de gestion et de vérification des tickets de l'événement La Nuit de l'Aura, avec un espace protégé par authentification.",
+        "Ticket management and verification system for the La Nuit de l'Aura event, with an authentication-protected workspace."),
+      tags: ["React JS", "Supabase", "PostgreSQL", "Prisma", "NestJS"], glow: "rgba(201,168,76,.3)",
+      roles: [
+        L("L'interface : gestion des tickets, vérification à l'entrée et espace connecté.", "The interface: ticket management, check-in at the door and the signed-in workspace."),
+        L("L'hébergement de la base PostgreSQL.", "Hosting for the PostgreSQL database."),
+        L("La base de données : tickets, statut de validation et comptes.", "The database: tickets, validation status and accounts."),
+        L("L'ORM : schéma des données et requêtes typées vers PostgreSQL.", "The ORM: data schema and type-safe queries to PostgreSQL."),
+        L("L'API : création et validation des tickets, authentification et protection des routes.", "The API: creating and validating tickets, authentication and route protection."),
+      ],
+    },
+    {
+      domains: ["dev"],
+      cat: L("réseau social · humour ivoirien", "social network · Ivorian humor"), title: "On Bade", url: "onbade.com",
+      live: "https://www.onbade.com/", img: "assets/projects/onbade.jpg", collab: true,
+      desc: L("Réseau social installable (PWA) pour raconter ses galères du quotidien en mode bading : publications avec images et stickers, likes, commentaires, rebades et publication anonyme.",
+        "Installable social web app (PWA) for sharing everyday mishaps, Ivorian style: posts with images and stickers, likes, comments, rebades (reposts) and anonymous posting."),
+      tags: ["React JS", "Next.js", "PostgreSQL", "Resend"], glow: "rgba(152, 16, 230,.3)",
+      roles: [
+        L("L'interface : fil d'actualité, publications avec images et stickers, likes et commentaires.", "The interface: feed, posts with images and stickers, likes and comments."),
+        L("Le framework full-stack : rendu des pages, routes API côté serveur et version installable (PWA).", "The full-stack framework: page rendering, server-side API routes and the installable app (PWA)."),
+        L("La base de données : comptes, publications, likes, commentaires et rebades.", "The database: accounts, posts, likes, comments and rebades."),
+        L("L'envoi des e-mails de l'application.", "Sending the app's e-mails."),
+      ],
+    },
+    {
+      domains: ["dev"],
       cat: L("iot · club robotique iua", "iot · iua robotics club"), title: L("RFID Pointage", "RFID Attendance"), url: "rfid.iua.local/api",
       desc: L("Un badge passé devant un lecteur Arduino enregistre l'entrée du membre en temps réel. Chaque pointage est tracé et consultable sur un tableau de bord.",
         "Tapping a badge on an Arduino reader logs the member's arrival in real time. Every check-in is recorded and viewable on a dashboard."),
@@ -650,37 +646,49 @@
 }`,
     },
     {
-      cat: L("entreprise · djoumaf côte d'ivoire", "company · djoumaf côte d'ivoire"), title: "Djoumaf Auth", url: "auth.djoumaf.ci",
-      desc: L("Authentification à jetons d'accès courts, rafraîchis via un cookie HttpOnly sécurisé, et allègement des échanges entre front et back pour réduire la latence.",
-        "Authentication with short-lived access tokens, refreshed through a secure HttpOnly cookie, plus leaner front-end/back-end exchanges to reduce latency."),
-      tags: ["Node.js", "JWT", "Refresh tokens", L("Sécurité", "Security"), "Perf"], glow: "rgba(124,196,255,.25)",
+      domains: ["cyber"],
+      cat: L("cryptographie · chiffrement aes", "cryptography · aes encryption"), title: L("AES Chiffrement", "AES Encryption"), url: "aes-test.netlify.app",
+      live: "https://aes-test.netlify.app/", img: "assets/projects/aes.jpg",
+      desc: L("Site qui chiffre et déchiffre un message à partir d'une clé secrète, avec l'algorithme de chiffrement symétrique AES.",
+        "Web app that encrypts and decrypts a message with a secret key, using the AES symmetric encryption algorithm."),
+      tags: ["React JS"], glow: "rgba(152, 16, 230,.3)",
       roles: [
-        L("Le serveur d'authentification et de gestion des sessions.", "The authentication and session server."),
-        L("Des jetons d'accès courts, signés, pour chaque requête.", "Short-lived signed access tokens for every request."),
-        L("Le renouvellement de session via un cookie HttpOnly sécurisé.", "Session renewal through a secure HttpOnly cookie."),
-        L("Le contrôle d'accès et la protection contre le vol de session.", "Access control and protection against session hijacking."),
-        L("Des échanges allégés entre front et back pour réduire la latence.", "Leaner front-end/back-end exchanges to reduce latency."),
+        L("L'interface et la logique : saisie du message et de la clé, chiffrement et déchiffrement AES directement dans le navigateur.", "The interface and the logic: entering the message and key, AES encryption and decryption right in the browser."),
       ],
-      kpi: "Auth", kpiLabel: L("tokens courts, refresh sécurisé", "short-lived tokens, secure refresh"),
-      req: `<span class="m">POST</span> <span class="u">/auth/refresh</span>
-<span class="h">Cookie: rt=••••••; HttpOnly; Secure</span>
-
-<span class="st">200 OK</span>
-{
-  <span class="k">"accessToken"</span>: <span class="s">"eyJ…"</span>,
-  <span class="k">"expiresIn"</span>: 900
-}`,
+    },
+    {
+      domains: ["dev"],
+      cat: L("éducation · apprentissage de java", "education · learning java"), title: "Java Quest", url: "java-quest-tan.vercel.app",
+      live: "https://java-quest-tan.vercel.app/", img: "assets/projects/java-quest.jpg",
+      desc: L("Jeu pour apprendre Java en codant : 48 niveaux organisés en missions, où l'on écrit du vrai code Java exécuté pas à pas dans le navigateur, avec un résultat visuel à chaque étape.",
+        "Game for learning Java by coding: 48 levels grouped into missions, where you write real Java code that runs step by step in the browser, with visual feedback at each step."),
+      tags: ["React JS"], glow: "rgba(59,130,246,.3)",
+      roles: [
+        L("Tout le jeu : éditeur de code, missions et niveaux, exécution du code Java pas à pas avec son rendu visuel.", "The whole game: code editor, missions and levels, step-by-step execution of the Java code with its visual output."),
+      ],
+    },
+    {
+      domains: ["dev"],
+      cat: L("plateforme · département informatique iua", "platform · iua computer science department"), title: L("Cours IUA", "IUA Courses"), url: "cours-redis-iua.netlify.app",
+      live: "https://cours-redis-iua.netlify.app/", img: "assets/projects/cours-iua.jpg",
+      desc: L("Plateforme qui centralise les PDF de cours du département informatique de l'IUA, classés par niveau et par filière.",
+        "Platform that centralizes course PDFs for the IUA computer science department, organized by year and program."),
+      tags: ["React JS", "Supabase (PostgreSQL)"], glow: "rgba(220,56,45,.3)",
+      roles: [
+        L("L'interface : navigation par niveau et par filière, recherche et ouverture des PDF.", "The interface: browsing by year and program, searching and opening the PDFs."),
+        L("Le backend hébergé : base de données des cours, classés par niveau et par filière.", "The hosted backend: the course database, organized by year and program."),
+      ],
     },
   ];
   (function projects() {
     const stack = $("#projStack");
-    $("#projTotal").textContent = String(PROJECTS.length).padStart(2, "0");
-    // tuile « En chiffres » de la section À propos : toujours à jour avec la liste
+    const tabs = $$("#projTabs button"), pill = $("#projTabPill");
+    // tuile « En chiffres » de la section À propos : toujours à jour avec la liste complète
     $$(".js-stat-projects").forEach((el) => (el.textContent = PROJECTS.length));
     $$(".js-stat-live").forEach((el) => (el.textContent = PROJECTS.filter((x) => x.live).length));
     const FLIP_ICO = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg>`;
     const visit = (p) => p.live ? `<a class="p-card__visit" href="${p.live}" target="_blank" rel="noopener">${p.linkLabel || L("Voir le site en ligne", "Visit the live site")} <svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg></a>` : "";
-    stack.innerHTML = PROJECTS.map((p) => `
+    const cardHTML = (p) => `
       <article class="p-card" style="--glow:${p.glow}">
        <div class="p-card__flip">
        <div class="p-card__face p-card__front">
@@ -715,15 +723,17 @@
         </div>
        </div>
        </div>
-      </article>`).join("");
+      </article>`;
 
-    decorateTech($$(".tags li, .roles__name", stack));
-    let cards = $$(".p-card", stack);
-    let order = cards.map((_, i) => i); // order[0] = front card index
+    let cards = [];
+    let order = [];
     let animating = false;
+    let currentFilter = "all";
+    let hoverT;
+
     // recto / verso : survol (souris) ou bouton « Technos » (tactile, clavier)
     const flip = (card, on, focus) => {
-      if (card.classList.contains("is-flipped") === on) return;
+      if (!card || card.classList.contains("is-flipped") === on) return;
       card.classList.toggle("is-flipped", on);
       const [front, back] = $$(".p-card__face", card);
       front.inert = on; front.setAttribute("aria-hidden", on);
@@ -738,17 +748,65 @@
       if (depth !== 0) flip(cards[ci], false);
       gsap.to(cards[ci], { ...pos(depth), duration: instant ? 0 : 0.9, ease: "expo.out" });
     });
-    layout(true);
 
     const setCounter = (dirSign) => {
       const el = $("#projIdx");
-      const val = String(order[0] + 1).padStart(2, "0");
+      const val = order.length ? String(order[0] + 1).padStart(2, "0") : "00";
       if (reduceMotion) return (el.textContent = val);
       gsap.to(el, { yPercent: -60 * dirSign, opacity: 0, duration: 0.2, onComplete: () => { el.textContent = val; gsap.fromTo(el, { yPercent: 60 * dirSign, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.4, ease: "expo.out" }); } });
     };
 
+    const bindCardHover = () => {
+      if (!finePointer) return;
+      cards.forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          clearTimeout(hoverT);
+          hoverT = setTimeout(() => { if (!dragging && !animating && card === cards[order[0]]) flip(card, true); }, 180);
+        });
+        card.addEventListener("mouseleave", () => { clearTimeout(hoverT); flip(card, false); });
+      });
+    };
+
+    const renderDeck = (filter, animate) => {
+      const list = filter === "all" ? PROJECTS : PROJECTS.filter((p) => (p.domains || []).includes(filter));
+      stack.innerHTML = list.map(cardHTML).join("");
+      decorateTech($$(".tags li, .roles__name", stack));
+      cards = $$(".p-card", stack);
+      order = cards.map((_, i) => i);
+      $("#projTotal").textContent = String(list.length).padStart(2, "0");
+      $("#projIdx").textContent = list.length ? "01" : "00";
+      animating = false;
+      layout(!animate);
+      if (animate && !reduceMotion) {
+        gsap.from(cards, { y: 36, opacity: 0, duration: 0.55, stagger: 0.06, ease: "expo.out", clearProps: "opacity", onComplete: () => layout(true) });
+      }
+      bindCardHover();
+    };
+
+    const movePill = (btn, instant) => {
+      if (!btn || !pill) return;
+      gsap.to(pill, { x: btn.offsetLeft - 5, width: btn.offsetWidth, duration: instant ? 0 : 0.6, ease: "expo.out" });
+    };
+
+    const setFilter = (filter, btn) => {
+      if (filter === currentFilter) return;
+      currentFilter = filter;
+      tabs.forEach((t) => { t.classList.toggle("active", t === btn); t.setAttribute("aria-selected", t === btn); });
+      movePill(btn);
+      if (!reduceMotion) {
+        gsap.to(cards, { y: 18, opacity: 0, duration: 0.2, onComplete: () => renderDeck(filter, true) });
+      } else {
+        renderDeck(filter, false);
+      }
+    };
+
+    tabs.forEach((b) => b.addEventListener("click", () => setFilter(b.dataset.filter, b)));
+    renderDeck("all", false);
+    requestAnimationFrame(() => movePill(tabs[0], true));
+    addEventListener("resize", () => movePill($("#projTabs button.active"), true));
+
     const next = (fromX = 0) => {
-      if (animating) return;
+      if (animating || cards.length < 2) return;
       animating = true;
       const front = cards[order[0]];
       const dir = fromX < 0 ? -1 : 1;
@@ -759,7 +817,7 @@
         .to(front, { x: 0, duration: 0.9, ease: "expo.out" });
     };
     const prev = () => {
-      if (animating) return;
+      if (animating || cards.length < 2) return;
       animating = true;
       const backIdx = order[order.length - 1];
       const back = cards[backIdx];
@@ -782,18 +840,8 @@
       const card = btn.closest(".p-card");
       flip(card, !card.classList.contains("is-flipped"), e.detail === 0);
     });
-    if (finePointer) {
-      let hoverT;
-      cards.forEach((card) => {
-        card.addEventListener("mouseenter", () => {
-          clearTimeout(hoverT);
-          hoverT = setTimeout(() => { if (!dragging && !animating && card === cards[order[0]]) flip(card, true); }, 180);
-        });
-        card.addEventListener("mouseleave", () => { clearTimeout(hoverT); flip(card, false); });
-      });
-    }
 
-    stack.addEventListener("pointerdown", (e) => { if (animating || e.target.closest("a, button")) return; dragging = true; startX = e.clientX; dx = 0; stack.setPointerCapture(e.pointerId); });
+    stack.addEventListener("pointerdown", (e) => { if (animating || cards.length < 2 || e.target.closest("a, button")) return; dragging = true; startX = e.clientX; dx = 0; stack.setPointerCapture(e.pointerId); });
     stack.addEventListener("pointermove", (e) => {
       if (!dragging) return;
       dx = e.clientX - startX;
@@ -811,12 +859,12 @@
     // 3D tilt of front card on hover
     if (finePointer && !reduceMotion) {
       stack.addEventListener("mousemove", (e) => {
-        if (dragging || animating) return;
+        if (dragging || animating || !cards.length) return;
         const r = stack.getBoundingClientRect();
         const nx = (e.clientX - r.left) / r.width - 0.5, ny = (e.clientY - r.top) / r.height - 0.5;
         gsap.to(cards[order[0]], { rotationY: nx * 8, rotationX: -ny * 8, transformPerspective: 1200, duration: 0.6, ease: "power3" });
       });
-      stack.addEventListener("mouseleave", () => gsap.to(cards[order[0]], { rotationY: 0, rotationX: 0, duration: 0.8, ease: "power3" }));
+      stack.addEventListener("mouseleave", () => cards.length && gsap.to(cards[order[0]], { rotationY: 0, rotationX: 0, duration: 0.8, ease: "power3" }));
     }
 
     if (!reduceMotion) {
@@ -866,6 +914,86 @@
         </div>
       </li>`).join("");
     if (!reduceMotion) gsap.from(".cert", { y: 20, opacity: 0, duration: 0.7, stagger: 0.08, ease: "power2.out", scrollTrigger: { trigger: grid, start: "top 85%" } });
+  })();
+
+  /* ---------------- TIKTOK EMBEDS ----------------
+     Ajouter un post TikTok = ajouter un objet ici :
+       { id: "7629460772871015701",
+         type: "video" | "photo",
+         url: "https://www.tiktok.com/@jean_emmvnuel667/video/7629460772871015701",
+         label: L("Titre court du post", "Short post title") }
+     Chargement au clic (un seul lecteur à la fois) pour éviter le rate-limit
+     TikTok (erreur 2009) et garder la page légère. */
+  const TIKTOK_POSTS = [
+    {
+      id: "7722101775884373255",
+      type: "video",
+      url: "https://www.tiktok.com/@jean_emmvnuel667/video/7722101775884373255",
+      label: L("Vidéo TikTok #1", "TikTok video #1"),
+    },
+    {
+      id: "7675847010389413138",
+      type: "video",
+      url: "https://www.tiktok.com/@jean_emmvnuel667/video/7675847010389413138",
+      label: L("Vidéo TikTok #2", "TikTok video #2"),
+    },
+    {
+      id: "7603874485296565512",
+      type: "video",
+      url: "https://www.tiktok.com/@jean_emmvnuel667/video/7603874485296565512",
+      label: L("Vidéo TikTok #3", "TikTok video #3"),
+    },
+    {
+      id: "7629460772871015701",
+      type: "photo",
+      url: "https://www.tiktok.com/@jean_emmvnuel667/photo/7629460772871015701",
+      label: L("Présentation de DispoMed", "DispoMed showcase"),
+    },
+  ];
+  (function tiktok() {
+    const grid = $("#tiktokGrid");
+    if (!grid || !TIKTOK_POSTS.length) return;
+    const renderFacade = (p, i) => `
+      <div class="tiktok__facade">
+        <div class="tiktok__badge">
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-tt"/></svg>
+          <span>${p.type === "photo" ? L("Carrousel", "Photo post") : L("Vidéo", "Video")}</span>
+        </div>
+        <h3 class="tiktok__title">${p.label}</h3>
+        <p class="tiktok__handle">@jean_emmvnuel667</p>
+        <div class="tiktok__actions">
+          ${p.type === "video"
+            ? `<button type="button" class="btn btn--dark btn--sm tiktok__load" data-idx="${i}">
+                <span>${L("Lire la vidéo", "Play video")}</span>
+              </button>`
+            : ""}
+          <a href="${p.url}" target="_blank" rel="noopener" class="link-line tiktok__ext">
+            ${L("Ouvrir sur TikTok", "Open on TikTok")}
+            <svg width="13" height="13" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>`;
+
+    grid.innerHTML = TIKTOK_POSTS.map((p, i) => `<article class="tiktok__card" data-idx="${i}">${renderFacade(p, i)}</article>`).join("");
+
+    grid.addEventListener("click", (e) => {
+      const btn = e.target.closest(".tiktok__load");
+      if (!btn) return;
+      const idx = +btn.dataset.idx;
+      const p = TIKTOK_POSTS[idx];
+      if (!p) return;
+      // Restaure les autres cartes pour ne garder qu'un lecteur actif à la fois (évite l'erreur 2009)
+      $$(".tiktok__card.is-playing", grid).forEach((el) => {
+        const oi = +el.dataset.idx;
+        el.classList.remove("is-playing");
+        el.innerHTML = renderFacade(TIKTOK_POSTS[oi], oi);
+      });
+      const card = btn.closest(".tiktok__card");
+      card.classList.add("is-playing");
+      card.innerHTML = `<iframe class="tiktok__frame" src="https://www.tiktok.com/embed/v2/${p.id}" title="${p.label}" loading="lazy" allow="encrypted-media; fullscreen" allowfullscreen></iframe>`;
+    });
+
+    if (!reduceMotion) gsap.from(".tiktok__card", { y: 20, opacity: 0, duration: 0.7, stagger: 0.08, ease: "power2.out", scrollTrigger: { trigger: grid, start: "top 85%" } });
   })();
 
   /* ---------------- CONTACT ---------------- */

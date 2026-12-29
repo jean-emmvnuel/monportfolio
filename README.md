@@ -1,6 +1,6 @@
 # Portfolio · Jean Emmanuel Ahossi
 
-Développeur backend Node.js / NestJS à Abidjan, en reconversion vers le DevOps puis le DevSecOps.
+Développeur backend Node.js / NestJS à Abidjan, passionné par le développement logiciel et la cybersécurité.
 
 Site statique en HTML, CSS et JavaScript, animé avec [GSAP](https://gsap.com/) (ScrollTrigger) et [Lenis](https://github.com/darkroomengineering/lenis) pour le défilement fluide.
 
@@ -23,6 +23,6 @@ Puis ouvrir http://localhost:5500.
 
 ## Contact
 
-- WhatsApp : +225 07 04 52 64 37
+- WhatsApp : +225 07 14 04 62 35
 - E-mail : emmanuelahossi667@gmail.com
 - GitHub : [jean-emmvnuel](https://github.com/jean-emmvnuel)

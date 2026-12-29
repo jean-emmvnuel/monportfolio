@@ -12,9 +12,9 @@
 
   const EN = {
     /* meta */
-    "meta.title": "Jean Emmanuel Ahossi · Backend Developer, future DevSecOps Engineer",
-    "meta.desc": "Jean Emmanuel Ahossi, Node.js and NestJS backend developer based in Abidjan, Côte d'Ivoire, moving into DevOps and DevSecOps.",
-    "meta.ogDesc": "Node.js and NestJS backend developer based in Abidjan, Côte d'Ivoire, moving into DevOps and DevSecOps.",
+    "meta.title": "Jean Emmanuel Ahossi · Backend Developer & Cybersecurity Enthusiast",
+    "meta.desc": "Jean Emmanuel Ahossi, Node.js and NestJS backend developer based in Abidjan, Côte d'Ivoire, passionate about software development and cybersecurity.",
+    "meta.ogDesc": "Node.js and NestJS backend developer based in Abidjan, Côte d'Ivoire, passionate about software development and cybersecurity.",
     "meta.locale": "en_US",
     "meta.localeAlt": "fr_FR",
 
@@ -33,8 +33,8 @@
     "nav.burger": "Open menu",
 
     /* hero */
-    "hero.title": "I build solid <em>back-ends</em>. Now I'm learning to <em class=\"accent\">deploy</em> and <em>secure them.</em>",
-    "hero.sub": "<b>Node.js</b> and <b>NestJS</b> backend developer based in Abidjan, Côte d'Ivoire. I design secure APIs and I'm specializing in <b>DevOps</b>, with <b>DevSecOps</b> as my goal.",
+    "hero.title": "I build solid <em>applications</em>, with <em class=\"accent\">cybersecurity</em> as my <em>guiding thread.</em>",
+    "hero.sub": "<b>Node.js</b> and <b>NestJS</b> backend developer based in Abidjan, Côte d'Ivoire. Passionate about <b>software development</b> and <b>cybersecurity</b>, also exploring DevOps and Cloud to better deploy and protect what I build.",
     "hero.cta": "View my projects",
     "hero.wa": "Message me on WhatsApp",
     "hero.alt": "Portrait of Jean Emmanuel Ahossi",
@@ -49,27 +49,27 @@
     "about.b.h": "Autonomous &amp; team player",
     "about.b.p": "Tech watch, fast learning and Scrum. Comfortable owning a project alone or collaborating with others.",
     "about.c.k": "By the numbers",
-    "about.c.h": "<span class=\"js-stat-projects\">7</span> projects",
-    "about.c.p": "<span class=\"js-stat-live\">5</span> with a live demo",
+    "about.c.h": "<span class=\"js-stat-projects\">8</span> projects",
+    "about.c.p": "<span class=\"js-stat-live\">6</span> with a live demo",
     "about.d.p": "Côte d'Ivoire · UTC+0",
     "about.e.k": "Right now",
-    "about.e.h": "Master's in Mobile Computing, Big Data &amp; Cloud",
-    "about.e.p": "ESATIC, Abidjan · first year (2026–2028)",
+    "about.e.h": "Master's MBDS · Mobile Computing, Big Data &amp; Cloud",
+    "about.e.p": "French dual degree · ESATIC (Abidjan) &amp; Université Côte d'Azur (France) · 1st year (2026–2028)",
     "about.f.k": "Languages",
     "about.f.h": "French · English",
     "about.f.p": "French: fluent. English: A2 (CEFR), improving.",
 
     /* pipeline */
     "pipe.title": "My <em>path</em> in four steps",
-    "pipe.intro": "Only the first step is mastered. The next ones are what I'm learning and what I'm aiming for; the code snippets show what I'm working towards, not production experience.",
+    "pipe.intro": "From backend development toward cybersecurity and reliable deployment: the first step is my core foundation, the next ones reflect what I'm exploring and building.",
     "pipe.b1": "<svg width=\"13\" height=\"13\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg>Mastered",
     "pipe.b2": "<i class=\"spin\" aria-hidden=\"true\"></i>In progress",
     "pipe.b3": "<svg width=\"13\" height=\"13\" aria-hidden=\"true\"><use href=\"#i-clock\"/></svg>Next step",
-    "pipe.b4": "<svg width=\"13\" height=\"13\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg>Goal",
-    "pipe.p1": "My current job. I design robust, secure and maintainable REST APIs with Node.js, Express and NestJS.",
-    "pipe.p2": "I'm learning to package my APIs into reproducible containers. I know the basics of Docker and Linux and practice on personal projects.",
-    "pipe.p3": "Not acquired yet. Automating continuous integration and delivery, and managing infrastructure in the cloud: that's what I'll learn during my master's degree in Cloud at ESATIC.",
-    "pipe.p4": "Where I'm heading. Building security into every stage of the pipeline: code analysis, image scanning, secrets management. A goal, not yet a skill.",
+    "pipe.b4": "<svg width=\"13\" height=\"13\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg>Cybersecurity focus",
+    "pipe.p1": "My core craft. I design robust, structured and maintainable REST APIs with Node.js, Express and NestJS.",
+    "pipe.p2": "Packaging my APIs into reproducible containers with Docker and Linux on personal projects.",
+    "pipe.p3": "Automating continuous integration, testing and cloud deployment — at the heart of my Master's degree at ESATIC.",
+    "pipe.p4": "Going deeper into application and offensive security: OWASP, code analysis, image scanning and secrets management across the full lifecycle.",
 
     /* skills */
     "skills.title": "The tools of my <em>trade</em>",
@@ -79,7 +79,11 @@
 
     /* projects */
     "proj.title": "What I've <em>shipped</em>",
-    "proj.intro": "Backend APIs and web apps in healthcare, IoT, authentication and social media. Real-world projects, built to last.",
+    "proj.intro": "Real-world web, mobile and API projects spanning software development and security. Filter to explore each side.",
+    "proj.filterAria": "Filter projects",
+    "proj.filter.all": "All",
+    "proj.filter.dev": "Dev",
+    "proj.filter.cyber": "Cyber",
     "proj.prev": "Previous project",
     "proj.next": "Next project",
     "proj.drag": "drag",
@@ -96,8 +100,9 @@
     "journey.x3.head": "<h4>Backend Developer</h4><time>Nov 2025</time>",
     "journey.x3.org": "Robotics Club, Computer Science Department, IUA",
     "journey.x3.p": "Built the API for the club's RFID attendance system and integrated it with the Arduino readers.",
-    "journey.e1.head": "<h4>Master's in Mobile Computing, Big Data &amp; Cloud</h4><time>2026 – 2028</time>",
-    "journey.e1.p": "Cloud, distributed systems and large-scale data. The foundation of my DevOps specialization.",
+    "journey.e1.head": "<h4>Master's MBDS · Mobile Computing, Big Data &amp; Cloud</h4><time>2026 – 2028</time>",
+    "journey.e1.org": "ESATIC, Abidjan · Université Côte d'Azur, France",
+    "journey.e1.p": "French–Ivorian dual degree. Cloud, distributed systems and large-scale data.",
     "journey.e2.head": "<h4>Bachelor's Degree in Computer Engineering</h4><time>2023 – 2026</time>",
     "journey.e2.org": "Institut Universitaire d'Abidjan (IUA)",
     "journey.e2.p": "<span class=\"pill-hl\">Graduated with highest honors</span>",
@@ -105,14 +110,19 @@
 
     /* certificates */
     "certs.title": "My <em>certificates</em>",
-    "certs.intro": "Courses I have completed and passed. Click a card to open the original certificate. My DevOps certifications will be added here.",
-    "certs.empty1": "My first DevOps certifications are in preparation.",
+    "certs.intro": "Courses I have completed and passed. Click a card to open the original certificate. My upcoming cybersecurity and DevOps certifications will be added here.",
+    "certs.empty1": "My upcoming cybersecurity and DevOps certifications are in preparation.",
     "certs.empty2": "I'll publish them here and on LinkedIn as soon as I earn them.",
     "certs.empty3": "Follow my journey on LinkedIn",
 
+    /* tiktok */
+    "tt.title": "On <em>TikTok</em>",
+    "tt.intro": "I also share my projects, what I learn in development and cybersecurity, and behind-the-scenes moments from my journey.",
+    "tt.cta": "Visit @jean_emmvnuel667",
+
     /* contact / footer */
-    "contact.title": "A <em>backend</em> project or a first <em>DevOps</em> role?",
-    "contact.sub": "I'm ready to work on backend projects and eager to put DevOps into practice: internship, work-study, freelance or just a chat. WhatsApp is the fastest way to reach me.",
+    "contact.title": "A <em>web / backend</em> project or a <em>cybersecurity</em> challenge?",
+    "contact.sub": "I'm ready to work on backend development and driven by cybersecurity and DevOps: internship, work-study, freelance or just a chat. WhatsApp is the fastest way to reach me.",
     "contact.waAria": "Message me on WhatsApp at +225 07 04 52 64 37",
     "contact.wa": "Message me on WhatsApp",
     "contact.copy": "Copy email address",

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="light">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -7,19 +8,24 @@
     /* Langue : ?lang= > choix enregistré > langue du navigateur. Appliquée avant le rendu. */
     (function () {
       var l;
-      try { l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang"); } catch (e) {}
+      try { l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang"); } catch (e) { }
       if (l !== "fr" && l !== "en") l = /^fr\b/i.test(navigator.language || "fr") ? "fr" : "en";
       document.documentElement.lang = l;
     })();
   </script>
-  <title data-i18n="meta.title">Jean Emmanuel Ahossi · Développeur backend, futur DevSecOps</title>
-  <meta name="description" content="Jean Emmanuel Ahossi, développeur backend Node.js et NestJS à Abidjan, en route vers le DevOps et le DevSecOps." data-i18n-attr="content:meta.desc" />
+  <title data-i18n="meta.title">Jean Emmanuel Ahossi · Développeur backend &amp; passionné de cybersécurité</title>
+  <meta name="description"
+    content="Jean Emmanuel Ahossi, développeur backend Node.js et NestJS à Abidjan, passionné par le développement logiciel et la cybersécurité."
+    data-i18n-attr="content:meta.desc" />
   <meta name="author" content="Jean Emmanuel Ahossi" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" data-i18n-attr="content:meta.locale" />
   <meta property="og:locale:alternate" content="en_US" data-i18n-attr="content:meta.localeAlt" />
-  <meta property="og:title" content="Jean Emmanuel Ahossi · Développeur backend, futur DevSecOps" data-i18n-attr="content:meta.title" />
-  <meta property="og:description" content="Développeur backend Node.js et NestJS à Abidjan, en reconversion vers le DevOps et le DevSecOps." data-i18n-attr="content:meta.ogDesc" />
+  <meta property="og:title" content="Jean Emmanuel Ahossi · Développeur backend &amp; passionné de cybersécurité"
+    data-i18n-attr="content:meta.title" />
+  <meta property="og:description"
+    content="Développeur backend Node.js et NestJS à Abidjan, passionné par le développement logiciel et la cybersécurité."
+    data-i18n-attr="content:meta.ogDesc" />
   <meta property="og:image" content="assets/icons/icon-512.png" />
 
   <!-- Icons / PWA -->
@@ -33,28 +39,88 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
 
   <!-- Icon sprite -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></symbol>
-    <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
-    <symbol id="i-ob" viewBox="0 0 256 256"><g transform="translate(-17.66 -14.25) scale(1.138)"><g transform="translate(-3 -3)" fill="currentColor"><path d="M36 46a26 26 0 0 1 52 0V210a26 26 0 0 1-52 0Z"/><path fill-rule="evenodd" d="M66 156A80 80 0 1 0 226 156A80 80 0 1 0 66 156Z M98 140H194A48 48 0 0 1 98 140Z"/></g></g></symbol>
-    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.4 3.5 5.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
-    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M7.9 20.1A9 9 0 1 0 3.9 16L2.5 21.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M15.6 13.9c-.3-.2-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.6.1a6.3 6.3 0 0 1-3-2.6c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.9-2c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 1.7.7 2.3.8 3.2.6.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3Z" fill="currentColor"/></symbol>
-    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></symbol>
-    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
-    <symbol id="i-logo" viewBox="0 0 256 256"><path fill="currentColor" d="M76 38h36v118a62 62 0 0 1-62 62h-8v-36h8a26 26 0 0 0 26-26z"/><rect fill="currentColor" x="128" y="38" width="84" height="34" rx="4"/><rect fill="#9810E6" x="128" y="101" width="62" height="34" rx="4"/><rect fill="currentColor" x="128" y="164" width="84" height="34" rx="4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2" />
+      <path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+    </symbol>
+    <symbol id="i-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2" />
+      <circle cx="12" cy="12" r="3.2" fill="currentColor" />
+    </symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+    </symbol>
+    <symbol id="i-ob" viewBox="0 0 256 256">
+      <g transform="translate(-17.66 -14.25) scale(1.138)">
+        <g transform="translate(-3 -3)" fill="currentColor">
+          <path d="M36 46a26 26 0 0 1 52 0V210a26 26 0 0 1-52 0Z" />
+          <path fill-rule="evenodd"
+            d="M66 156A80 80 0 1 0 226 156A80 80 0 1 0 66 156Z M98 140H194A48 48 0 0 1 98 140Z" />
+        </g>
+      </g>
+    </symbol>
+    <symbol id="i-team" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2" />
+      <path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.4 3.5 5.2"
+        fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+      <path d="M5 15V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linejoin="round" />
+      <circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="2" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" />
+      <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24">
+      <path d="M7.9 20.1A9 9 0 1 0 3.9 16L2.5 21.5Z" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linejoin="round" />
+      <path
+        d="M15.6 13.9c-.3-.2-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.6.1a6.3 6.3 0 0 1-3-2.6c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.9-2c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 1.7.7 2.3.8 3.2.6.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3Z"
+        fill="currentColor" />
+    </symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z" />
+    </symbol>
+    <symbol id="i-in" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+    </symbol>
+    <symbol id="i-logo" viewBox="0 0 256 256">
+      <path fill="currentColor" d="M76 38h36v118a62 62 0 0 1-62 62h-8v-36h8a26 26 0 0 0 26-26z" />
+      <rect fill="currentColor" x="128" y="38" width="84" height="34" rx="4" />
+      <rect fill="#9810E6" x="128" y="101" width="62" height="34" rx="4" />
+      <rect fill="currentColor" x="128" y="164" width="84" height="34" rx="4" />
+    </symbol>
   </svg>
 
   <!-- Preloader -->
@@ -77,8 +143,11 @@
 
   <!-- Nav -->
   <header class="nav" id="nav">
-    <a href="#hero" class="nav__logo" aria-label="Jean Emmanuel Ahossi, retour en haut" data-i18n-attr="aria-label:nav.logo">
-      <svg class="nav__logo-mark" width="34" height="34" aria-hidden="true"><use href="#i-logo"/></svg>
+    <a href="#hero" class="nav__logo" aria-label="Jean Emmanuel Ahossi, retour en haut"
+      data-i18n-attr="aria-label:nav.logo">
+      <svg class="nav__logo-mark" width="34" height="34" aria-hidden="true">
+        <use href="#i-logo" />
+      </svg>
       <span class="nav__logo-text">Jean Emmanuel <b>Ahossi</b></span>
     </a>
     <nav class="nav__links" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria">
@@ -90,15 +159,26 @@
       <a href="#certs" data-scramble data-i18n="nav.certs">Certificats</a>
     </nav>
     <div class="nav__actions">
-      <button class="lang-toggle" id="langToggle" type="button" aria-label="Passer le site en anglais" data-i18n-attr="aria-label:nav.lang">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Passer le site en anglais"
+        data-i18n-attr="aria-label:nav.lang">
         <span data-l="fr" aria-hidden="true">FR</span><span data-l="en" aria-hidden="true">EN</span>
       </button>
-      <button class="theme-toggle" id="themeToggle" aria-label="Basculer entre thème clair et sombre" data-i18n-attr="aria-label:nav.theme">
-        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <button class="theme-toggle" id="themeToggle" aria-label="Basculer entre thème clair et sombre"
+        data-i18n-attr="aria-label:nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+        </svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+        </svg>
       </button>
       <a href="#contact" class="btn btn--dark btn--sm magnetic"><span data-i18n="nav.cta">Me contacter</span></a>
-      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:nav.burger"><span></span><span></span></button>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"
+        data-i18n-attr="aria-label:nav.burger"><span></span><span></span></button>
     </div>
   </header>
 
@@ -114,10 +194,22 @@
       <a href="#contact">Contact</a>
     </nav>
     <div class="menu__foot">
-      <a href="https://wa.me/2250704526437" target="_blank" rel="noopener" class="menu__wa"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>+225 07 04 52 64 37</a>
-      <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener" class="menu__wa menu__in"><svg width="20" height="20" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a>
-      <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank" rel="noopener" class="menu__wa"><svg width="20" height="20" aria-hidden="true"><use href="#i-tt"/></svg>TikTok</a>
-      <a href="https://www.onbade.com/#/@J_Emmvnuel667" target="_blank" rel="noopener" class="menu__wa"><svg width="20" height="20" aria-hidden="true"><use href="#i-ob"/></svg>On Bade</a>
+      <a href="https://wa.me/2250714046235" target="_blank" rel="noopener" class="menu__wa"><svg width="20" height="20"
+          aria-hidden="true">
+          <use href="#i-wa" />
+        </svg>+225 07 04 52 64 37</a>
+      <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener"
+        class="menu__wa menu__in"><svg width="20" height="20" aria-hidden="true">
+          <use href="#i-in" />
+        </svg>LinkedIn</a>
+      <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank" rel="noopener" class="menu__wa"><svg width="20"
+          height="20" aria-hidden="true">
+          <use href="#i-tt" />
+        </svg>TikTok</a>
+      <a href="https://www.onbade.com/#/@J_Emmvnuel667" target="_blank" rel="noopener" class="menu__wa"><svg width="20"
+          height="20" aria-hidden="true">
+          <use href="#i-ob" />
+        </svg>On Bade</a>
       <span>emmanuelahossi667@gmail.com</span>
     </div>
   </div>
@@ -131,47 +223,66 @@
       <div class="container hero__grid">
         <div class="hero__content">
           <h1 class="hero__title" data-split data-i18n="hero.title">
-            Je construis des <em>back-ends</em> solides. J'apprends à les <em class="accent">déployer</em> et à les <em>sécuriser.</em>
+            Je construis des <em>applications</em> solides, avec la <em class="accent">cybersécurité</em> comme <em>fil
+              conducteur.</em>
           </h1>
 
           <p class="hero__sub reveal-up" data-i18n="hero.sub">
-            Développeur backend <b>Node.js</b> et <b>NestJS</b> à Abidjan. Je conçois des API sécurisées et je me spécialise en <b>DevOps</b>, avec le <b>DevSecOps</b> en ligne de mire.
+            Développeur backend <b>Node.js</b> et <b>NestJS</b> à Abidjan. Passionné par le <b>développement
+              logiciel</b> et la <b>cybersécurité</b>, j'explore aussi le DevOps et le Cloud pour mieux déployer et
+            protéger ce que je construis.
           </p>
 
           <div class="hero__ctas reveal-up">
             <a href="#projects" class="btn btn--dark magnetic">
               <span data-i18n="hero.cta">Voir mes projets</span>
-              <i class="btn__ico"><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></i>
+              <i class="btn__ico"><svg width="16" height="16" aria-hidden="true">
+                  <use href="#i-arrow" />
+                </svg></i>
             </a>
-            <a href="https://wa.me/2250704526437" target="_blank" rel="noopener" class="btn btn--ghost magnetic">
-              <svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>
+            <a href="https://wa.me/2250714046235" target="_blank" rel="noopener" class="btn btn--ghost magnetic">
+              <svg width="20" height="20" aria-hidden="true">
+                <use href="#i-wa" />
+              </svg>
               <span data-i18n="hero.wa">Écrire sur WhatsApp</span>
             </a>
           </div>
 
           <div class="hero__social reveal-up">
             <a href="https://github.com/jean-emmvnuel" target="_blank" rel="noopener" class="hero__gh link-line">
-              <svg width="18" height="18" aria-hidden="true"><use href="#i-gh"/></svg>GitHub
+              <svg width="18" height="18" aria-hidden="true">
+                <use href="#i-gh" />
+              </svg>GitHub
             </a>
-            <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener" class="hero__gh link-line">
-              <svg width="18" height="18" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn
+            <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener"
+              class="hero__gh link-line">
+              <svg width="18" height="18" aria-hidden="true">
+                <use href="#i-in" />
+              </svg>LinkedIn
             </a>
-            <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank" rel="noopener" class="hero__gh link-line">
-              <svg width="18" height="18" aria-hidden="true"><use href="#i-tt"/></svg>TikTok
+            <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank" rel="noopener"
+              class="hero__gh link-line">
+              <svg width="18" height="18" aria-hidden="true">
+                <use href="#i-tt" />
+              </svg>TikTok
             </a>
             <a href="https://www.onbade.com/#/@J_Emmvnuel667" target="_blank" rel="noopener" class="hero__gh link-line">
-              <svg width="18" height="18" aria-hidden="true"><use href="#i-ob"/></svg>On Bade
+              <svg width="18" height="18" aria-hidden="true">
+                <use href="#i-ob" />
+              </svg>On Bade
             </a>
           </div>
         </div>
 
         <figure class="portrait" id="portrait">
           <div class="portrait__frame">
-            <img src="assets/profile.jpg" alt="Portrait de Jean Emmanuel Ahossi" width="600" height="600" fetchpriority="high" data-i18n-attr="alt:hero.alt" />
+            <img src="assets/profile.jpg" alt="Portrait de Jean Emmanuel Ahossi" width="600" height="600"
+              fetchpriority="high" data-i18n-attr="alt:hero.alt" />
           </div>
           <figcaption class="portrait__cap">
             <span class="portrait__name">Jean Emmanuel Ahossi</span>
-            <span class="portrait__meta" data-i18n="hero.status"><span class="pulse" aria-hidden="true"></span>Ouvert aux opportunités · télétravail ou présentiel</span>
+            <span class="portrait__meta" data-i18n="hero.status"><span class="pulse" aria-hidden="true"></span>Ouvert
+              aux opportunités · télétravail ou présentiel</span>
           </figcaption>
         </figure>
       </div>
@@ -180,7 +291,8 @@
     <!-- Marquee -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track" id="marquee">
-        <span>Node.js</span><i></i><span>NestJS</span><i></i><span>Express</span><i></i><span>TypeScript</span><i></i><span>Prisma</span><i></i><span>PostgreSQL</span><i></i><span>MySQL</span><i></i><span>Supabase</span><i></i><span>JWT</span><i></i><span>REST API</span><i></i><span>React JS</span><i></i><span>Arduino</span><i></i>
+        <span>Node.js</span><i></i><span>NestJS</span><i></i><span>Express</span><i></i><span>TypeScript</span><i></i><span>Prisma</span><i></i><span>PostgreSQL</span><i></i><span>MySQL</span><i></i><span>Supabase</span><i></i><span>JWT</span><i></i><span>REST
+          API</span><i></i><span>React JS</span><i></i><span>Arduino</span><i></i>
       </div>
     </div>
 
@@ -189,35 +301,41 @@
       <div class="container">
         <p class="about__text" id="aboutText" data-i18n="about.text">
           Diplômé d'une licence en génie informatique avec mention Très Bien, j'ai livré depuis 2025 des projets
-          variés&nbsp;: des API NestJS, des applications web et une application mobile, en entreprise, en club et en équipe.
-          J'aime partir d'un besoin réel, modéliser les données proprement et livrer un code lisible, testé et déployable.
+          variés&nbsp;: des API NestJS, des applications web et une application mobile, en entreprise, en club et en
+          équipe.
+          J'aime partir d'un besoin réel, modéliser les données proprement et livrer un code lisible, testé et
+          déployable.
         </p>
 
         <div class="bento">
           <article class="tile tile--dark tile--a">
             <span class="tile__kicker" data-i18n="about.a.k">Mon métier</span>
             <h3 data-i18n="about.a.h">Développeur backend</h3>
-            <p data-i18n="about.a.p">API REST, authentification JWT, contrôle d'accès par rôles, ORM Prisma. Ce que je pratique déjà en projet et en entreprise.</p>
+            <p data-i18n="about.a.p">API REST, authentification JWT, contrôle d'accès par rôles, ORM Prisma. Ce que je
+              pratique déjà en projet et en entreprise.</p>
           </article>
           <article class="tile tile--b">
             <span class="tile__kicker" data-i18n="about.b.k">Façon de travailler</span>
             <h3 data-i18n="about.b.h">Autonome &amp; en équipe</h3>
-            <p data-i18n="about.b.p">Veille technologique, apprentissage rapide et méthode Scrum. À l'aise seul sur un projet comme en collaboration.</p>
+            <p data-i18n="about.b.p">Veille technologique, apprentissage rapide et méthode Scrum. À l'aise seul sur un
+              projet comme en collaboration.</p>
           </article>
           <article class="tile tile--accent tile--c">
             <span class="tile__kicker" data-i18n="about.c.k">En chiffres</span>
-            <h3 data-i18n="about.c.h"><span class="js-stat-projects">7</span> projets</h3>
-            <p data-i18n="about.c.p">dont <span class="js-stat-live">5</span> avec une démo en ligne</p>
+            <h3 data-i18n="about.c.h"><span class="js-stat-projects">8</span> projets</h3>
+            <p data-i18n="about.c.p">dont <span class="js-stat-live">6</span> avec une démo en ligne</p>
           </article>
           <article class="tile tile--d">
-            <svg class="tile__ico" width="26" height="26" aria-hidden="true"><use href="#i-pin"/></svg>
+            <svg class="tile__ico" width="26" height="26" aria-hidden="true">
+              <use href="#i-pin" />
+            </svg>
             <h3>Abidjan</h3>
             <p data-i18n="about.d.p">Côte d'Ivoire · UTC+0</p>
           </article>
           <article class="tile tile--e">
             <span class="tile__kicker" data-i18n="about.e.k">En ce moment</span>
-            <h3 data-i18n="about.e.h">Master Mobiquité, Big Data &amp; Cloud</h3>
-            <p data-i18n="about.e.p">ESATIC, Abidjan · 1<sup>re</sup> année (2026 à 2028)</p>
+            <h3 data-i18n="about.e.h">Master MBDS · Mobiquité, Big Data &amp; Cloud</h3>
+            <p data-i18n="about.e.p">Double diplôme français · ESATIC (Abidjan) &amp; Université Côte d'Azur (France) · 1<sup>re</sup> année (2026–2028)</p>
           </article>
           <article class="tile tile--f">
             <span class="tile__kicker" data-i18n="about.f.k">Langues</span>
@@ -232,7 +350,9 @@
     <section class="pipeline" id="pipeline">
       <div class="pipeline__head container">
         <h2 class="h2" data-split data-i18n="pipe.title">Ma <em>trajectoire</em> en quatre étapes</h2>
-        <p class="pipeline__intro" data-i18n="pipe.intro">Seule la première étape est acquise. Les suivantes sont ce que j'apprends et ce que je vise&nbsp;; les extraits de code montrent ce vers quoi je travaille, pas une expérience en production.</p>
+        <p class="pipeline__intro" data-i18n="pipe.intro">Du développement backend vers la cybersécurité et le
+          déploiement maîtrisé&nbsp;: la première étape est mon socle actuel, les suivantes reflètent ce que j'explore
+          et construis.</p>
         <div class="pipeline__track" aria-hidden="true">
           <div class="pipeline__line"><span id="pipeFill"></span></div>
           <div class="pipeline__stages">
@@ -249,10 +369,19 @@
           <article class="panel">
             <div class="panel__num" aria-hidden="true">01</div>
             <div class="panel__body">
-              <span class="badge badge--ok" data-i18n="pipe.b1"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg>Acquis</span>
-              <h3>Backend<br/><em>Developer</em></h3>
-              <p data-i18n="pipe.p1">Mon métier actuel. Je conçois des API REST robustes, sécurisées et maintenables avec Node.js, Express et NestJS.</p>
-              <ul class="tags"><li>NestJS</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>JWT</li></ul>
+              <span class="badge badge--ok" data-i18n="pipe.b1"><svg width="13" height="13" aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>Acquis</span>
+              <h3>Backend &amp;<br /><em>Software Dev</em></h3>
+              <p data-i18n="pipe.p1">Mon cœur de métier. Je conçois des API REST robustes, structurées et maintenables
+                avec Node.js, Express et NestJS.</p>
+              <ul class="tags">
+                <li>NestJS</li>
+                <li>Express</li>
+                <li>Prisma</li>
+                <li>PostgreSQL</li>
+                <li>JWT</li>
+              </ul>
             </div>
             <pre class="panel__code"><code><span class="c">// guard RBAC</span>
 <span class="k">@UseGuards</span>(JwtAuthGuard, RolesGuard)
@@ -267,9 +396,15 @@ findAll() {
             <div class="panel__num" aria-hidden="true">02</div>
             <div class="panel__body">
               <span class="badge badge--run" data-i18n="pipe.b2"><i class="spin" aria-hidden="true"></i>En cours</span>
-              <h3>Build &amp;<br/><em>Containerize</em></h3>
-              <p data-i18n="pipe.p2">J'apprends à empaqueter mes API dans des conteneurs reproductibles. J'ai les bases de Docker et de Linux, je pratique sur mes projets personnels.</p>
-              <ul class="tags"><li>Docker</li><li>Compose</li><li>Linux</li><li>Git</li></ul>
+              <h3>Build &amp;<br /><em>Containerize</em></h3>
+              <p data-i18n="pipe.p2">Empaqueter mes API dans des conteneurs reproductibles avec Docker et Linux sur mes
+                projets personnels.</p>
+              <ul class="tags">
+                <li>Docker</li>
+                <li>Compose</li>
+                <li>Linux</li>
+                <li>Git</li>
+              </ul>
             </div>
             <pre class="panel__code"><code><span class="k">FROM</span> node:20-alpine <span class="k">AS</span> build
 <span class="k">WORKDIR</span> /app
@@ -283,10 +418,18 @@ findAll() {
           <article class="panel">
             <div class="panel__num" aria-hidden="true">03</div>
             <div class="panel__body">
-              <span class="badge badge--queue" data-i18n="pipe.b3"><svg width="13" height="13" aria-hidden="true"><use href="#i-clock"/></svg>Prochaine étape</span>
-              <h3>DevOps<br/><em>Engineer</em></h3>
-              <p data-i18n="pipe.p3">Pas encore acquis. Automatiser l'intégration et le déploiement continus, piloter l'infrastructure dans le cloud&nbsp;: c'est ce que je vais apprendre pendant mon Master Cloud à l'ESATIC.</p>
-              <ul class="tags"><li>CI/CD</li><li>GitHub Actions</li><li>Cloud</li><li>IaC</li></ul>
+              <span class="badge badge--queue" data-i18n="pipe.b3"><svg width="13" height="13" aria-hidden="true">
+                  <use href="#i-clock" />
+                </svg>Prochaine étape</span>
+              <h3>Cloud &amp;<br /><em>DevOps</em></h3>
+              <p data-i18n="pipe.p3">Automatiser l'intégration, les tests et le déploiement continu dans le cloud, au
+                cœur de mon Master à l'ESATIC.</p>
+              <ul class="tags">
+                <li>CI/CD</li>
+                <li>GitHub Actions</li>
+                <li>Cloud</li>
+                <li>IaC</li>
+              </ul>
             </div>
             <pre class="panel__code"><code><span class="k">on</span>: [push]
 <span class="k">jobs</span>:
@@ -301,10 +444,19 @@ findAll() {
           <article class="panel panel--sec">
             <div class="panel__num" aria-hidden="true">04</div>
             <div class="panel__body">
-              <span class="badge badge--target" data-i18n="pipe.b4"><svg width="13" height="13" aria-hidden="true"><use href="#i-target"/></svg>Objectif</span>
-              <h3>DevSec<br/><em>Ops</em></h3>
-              <p data-i18n="pipe.p4">Ma destination. Intégrer la sécurité à chaque étape du pipeline&nbsp;: analyse du code, scan des images, gestion des secrets. Un objectif, pas encore une compétence.</p>
-              <ul class="tags"><li>SAST</li><li>DAST</li><li>Trivy</li><li>Secrets</li><li>OWASP</li></ul>
+              <span class="badge badge--target" data-i18n="pipe.b4"><svg width="13" height="13" aria-hidden="true">
+                  <use href="#i-target" />
+                </svg>Cap cybersécurité</span>
+              <h3>AppSec &amp;<br /><em>Cybersécurité</em></h3>
+              <p data-i18n="pipe.p4">Aller plus loin sur la sécurité applicative et offensive&nbsp;: OWASP, analyse de
+                code, scan des images et gestion des secrets tout au long du cycle de vie.</p>
+              <ul class="tags">
+                <li>SAST</li>
+                <li>DAST</li>
+                <li>Trivy</li>
+                <li>Secrets</li>
+                <li>OWASP</li>
+              </ul>
             </div>
             <pre class="panel__code"><code>$ trivy image api:latest
 <span class="c">Total: 0 (CRITICAL: 0, HIGH: 0)</span>
@@ -321,12 +473,16 @@ $ <span class="blink">▍</span></code></pre>
       <div class="container">
         <div class="skills__head">
           <h2 class="h2" data-split data-i18n="skills.title">Les outils de mon <em>atelier</em></h2>
-          <div class="tabs" role="tablist" id="skillTabs" aria-label="Catégories de compétences" data-i18n-attr="aria-label:skills.tabs">
+          <div class="tabs" role="tablist" id="skillTabs" aria-label="Catégories de compétences"
+            data-i18n-attr="aria-label:skills.tabs">
             <span class="tabs__pill" id="tabPill" aria-hidden="true"></span>
-            <button role="tab" aria-selected="true" aria-controls="skillGrid" data-tab="backend" class="active">Backend</button>
-            <button role="tab" aria-selected="false" aria-controls="skillGrid" data-tab="lang" data-i18n="skills.tab.lang">Langages</button>
+            <button role="tab" aria-selected="true" aria-controls="skillGrid" data-tab="backend"
+              class="active">Backend</button>
+            <button role="tab" aria-selected="false" aria-controls="skillGrid" data-tab="lang"
+              data-i18n="skills.tab.lang">Langages</button>
             <button role="tab" aria-selected="false" aria-controls="skillGrid" data-tab="devops">DevOps</button>
-            <button role="tab" aria-selected="false" aria-controls="skillGrid" data-tab="sec" data-i18n="skills.tab.sec">Sécurité</button>
+            <button role="tab" aria-selected="false" aria-controls="skillGrid" data-tab="sec"
+              data-i18n="skills.tab.sec">Sécurité</button>
           </div>
         </div>
 
@@ -341,18 +497,39 @@ $ <span class="blink">▍</span></code></pre>
       <div class="container projects__grid">
         <div class="projects__intro">
           <h2 class="h2" data-split data-i18n="proj.title">Ce que j'ai <em>livré</em></h2>
-          <p data-i18n="proj.intro">Des API backend et des applications web, dans la santé, l'IoT, l'authentification et le social. Des projets concrets, pensés pour durer.</p>
+          <p data-i18n="proj.intro">Des applications web, mobiles et des API concrètes, entre développement logiciel et
+            sécurité. Filtrez pour explorer chaque facette.</p>
+
+          <div class="tabs proj-tabs" role="tablist" id="projTabs" aria-label="Filtrer les projets"
+            data-i18n-attr="aria-label:proj.filterAria">
+            <span class="tabs__pill" id="projTabPill" aria-hidden="true"></span>
+            <button role="tab" aria-selected="true" aria-controls="projStack" data-filter="all" class="active"
+              data-i18n="proj.filter.all">Tous</button>
+            <button role="tab" aria-selected="false" aria-controls="projStack" data-filter="dev"
+              data-i18n="proj.filter.dev">Dev</button>
+            <button role="tab" aria-selected="false" aria-controls="projStack" data-filter="cyber"
+              data-i18n="proj.filter.cyber">Cyber</button>
+          </div>
 
           <div class="projects__meta">
-            <div class="projects__counter"><span id="projIdx">01</span> / <span id="projTotal">06</span></div>
+            <div class="projects__counter"><span id="projIdx">01</span> / <span id="projTotal">08</span></div>
             <div class="projects__nav">
-              <button class="round-btn magnetic" id="projPrev" aria-label="Projet précédent" data-i18n-attr="aria-label:proj.prev"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-              <button class="round-btn round-btn--accent magnetic" id="projNext" aria-label="Projet suivant" data-i18n-attr="aria-label:proj.next"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+              <button class="round-btn magnetic" id="projPrev" aria-label="Projet précédent"
+                data-i18n-attr="aria-label:proj.prev"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M15 6l-6 6 6 6" />
+                </svg></button>
+              <button class="round-btn round-btn--accent magnetic" id="projNext" aria-label="Projet suivant"
+                data-i18n-attr="aria-label:proj.next"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                  stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M9 6l6 6-6 6" />
+                </svg></button>
             </div>
           </div>
         </div>
 
-        <div class="stack" id="projStack" data-cursor-label="glisser" data-i18n-attr="data-cursor-label:proj.drag"></div>
+        <div class="stack" id="projStack" data-cursor-label="glisser" data-i18n-attr="data-cursor-label:proj.drag">
+        </div>
       </div>
     </section>
 
@@ -364,48 +541,65 @@ $ <span class="blink">▍</span></code></pre>
         <div class="journey__cols">
           <div class="timeline" data-timeline>
             <h3 class="timeline__title" data-i18n="journey.exp">Expérience</h3>
-            <svg class="timeline__line" preserveAspectRatio="none" viewBox="0 0 2 100" aria-hidden="true"><line x1="1" y1="0" x2="1" y2="100" /></svg>
+            <svg class="timeline__line" preserveAspectRatio="none" viewBox="0 0 2 100" aria-hidden="true">
+              <line x1="1" y1="0" x2="1" y2="100" />
+            </svg>
             <article class="t-item">
               <span class="t-dot" aria-hidden="true"></span>
               <div class="t-card">
-                <div class="t-head" data-i18n="journey.x1.head"><h4>Développeur Web &amp; Mobile</h4><time>avr. à juin 2026</time></div>
+                <div class="t-head" data-i18n="journey.x1.head">
+                  <h4>Développeur Web &amp; Mobile</h4><time>avr. à juin 2026</time>
+                </div>
                 <p class="t-org" data-i18n="journey.x1.org">Projet de fin de licence, Abidjan</p>
-                <p data-i18n="journey.x1.p">Conception et réalisation complètes de DispoMed&nbsp;: API NestJS, base PostgreSQL avec Prisma et application mobile React Native.</p>
+                <p data-i18n="journey.x1.p">Conception et réalisation complètes de DispoMed&nbsp;: API NestJS, base
+                  PostgreSQL avec Prisma et application mobile React Native.</p>
               </div>
             </article>
             <article class="t-item">
               <span class="t-dot" aria-hidden="true"></span>
               <div class="t-card">
-                <div class="t-head" data-i18n="journey.x2.head"><h4>Développeur Backend</h4><time>déc. 2025 à avr. 2026</time></div>
+                <div class="t-head" data-i18n="journey.x2.head">
+                  <h4>Développeur Backend</h4><time>déc. 2025 à avr. 2026</time>
+                </div>
                 <p class="t-org">Djoumaf Côte d'Ivoire, Abidjan</p>
-                <p data-i18n="journey.x2.p">Développement backend en entreprise, centré sur la sécurité des accès (authentification, sessions, contrôle d'accès) et sur les performances de l'API.</p>
+                <p data-i18n="journey.x2.p">Développement backend en entreprise, centré sur la sécurité des accès
+                  (authentification, sessions, contrôle d'accès) et sur les performances de l'API.</p>
               </div>
             </article>
             <article class="t-item">
               <span class="t-dot" aria-hidden="true"></span>
               <div class="t-card">
-                <div class="t-head" data-i18n="journey.x3.head"><h4>Développeur Backend</h4><time>nov. 2025</time></div>
+                <div class="t-head" data-i18n="journey.x3.head">
+                  <h4>Développeur Backend</h4><time>nov. 2025</time>
+                </div>
                 <p class="t-org" data-i18n="journey.x3.org">Club Robotique, département informatique de l'IUA</p>
-                <p data-i18n="journey.x3.p">Développement de l'API du système de pointage RFID du club et de son intégration avec les lecteurs Arduino.</p>
+                <p data-i18n="journey.x3.p">Développement de l'API du système de pointage RFID du club et de son
+                  intégration avec les lecteurs Arduino.</p>
               </div>
             </article>
           </div>
 
           <div class="timeline" data-timeline>
             <h3 class="timeline__title" data-i18n="journey.edu">Formation</h3>
-            <svg class="timeline__line" preserveAspectRatio="none" viewBox="0 0 2 100" aria-hidden="true"><line x1="1" y1="0" x2="1" y2="100" /></svg>
+            <svg class="timeline__line" preserveAspectRatio="none" viewBox="0 0 2 100" aria-hidden="true">
+              <line x1="1" y1="0" x2="1" y2="100" />
+            </svg>
             <article class="t-item">
               <span class="t-dot t-dot--accent" aria-hidden="true"></span>
               <div class="t-card t-card--hl">
-                <div class="t-head" data-i18n="journey.e1.head"><h4>Master Mobiquité, Big Data &amp; Cloud</h4><time>2026 à 2028</time></div>
-                <p class="t-org">ESATIC, Abidjan</p>
-                <p data-i18n="journey.e1.p">Cloud, systèmes distribués et données à grande échelle. Le socle de ma spécialisation DevOps.</p>
+                <div class="t-head" data-i18n="journey.e1.head">
+                  <h4>Master MBDS · Mobiquité, Big Data &amp; Cloud</h4><time>2026 à 2028</time>
+                </div>
+                <p class="t-org" data-i18n="journey.e1.org">ESATIC, Abidjan · Université Côte d'Azur, France</p>
+                <p data-i18n="journey.e1.p">Double diplôme franco-ivoirien. Cloud, systèmes distribués et données à grande échelle.</p>
               </div>
             </article>
             <article class="t-item">
               <span class="t-dot" aria-hidden="true"></span>
               <div class="t-card">
-                <div class="t-head" data-i18n="journey.e2.head"><h4>Licence Génie Informatique</h4><time>2023 à 2026</time></div>
+                <div class="t-head" data-i18n="journey.e2.head">
+                  <h4>Licence Génie Informatique</h4><time>2023 à 2026</time>
+                </div>
                 <p class="t-org" data-i18n="journey.e2.org">Institut Universitaire d'Abidjan</p>
                 <p data-i18n="journey.e2.p"><span class="pill-hl">Mention Très Bien</span></p>
               </div>
@@ -413,7 +607,9 @@ $ <span class="blink">▍</span></code></pre>
             <article class="t-item">
               <span class="t-dot" aria-hidden="true"></span>
               <div class="t-card">
-                <div class="t-head" data-i18n="journey.e3.head"><h4>Baccalauréat série D</h4><time>2020 à 2023</time></div>
+                <div class="t-head" data-i18n="journey.e3.head">
+                  <h4>Baccalauréat série D</h4><time>2020 à 2023</time>
+                </div>
                 <p class="t-org">Lycée Classique d'Abidjan</p>
               </div>
             </article>
@@ -427,75 +623,127 @@ $ <span class="blink">▍</span></code></pre>
       <div class="container">
         <div class="certs__head">
           <h2 class="h2" data-split data-i18n="certs.title">Mes <em>certificats</em></h2>
-          <p class="certs__intro" data-i18n="certs.intro">Les formations que j'ai suivies et validées. Cliquez sur une carte pour ouvrir le certificat original. Mes certifications DevOps viendront s'ajouter ici.</p>
+          <p class="certs__intro" data-i18n="certs.intro">Les formations que j'ai suivies et validées. Cliquez sur une
+            carte pour ouvrir le certificat original. Mes prochaines certifications en cybersécurité et DevOps viendront
+            s'ajouter ici.</p>
         </div>
         <ul class="certs__grid" id="certGrid"></ul>
         <div class="certs__empty" id="certEmpty" hidden>
-          <p class="certs__empty-title" data-i18n="certs.empty1">Mes premières certifications DevOps sont en préparation.</p>
+          <p class="certs__empty-title" data-i18n="certs.empty1">Mes prochaines certifications en cybersécurité et
+            DevOps sont en préparation.</p>
           <p data-i18n="certs.empty2">Je les publie ici et sur LinkedIn dès qu'elles sont obtenues.</p>
-          <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener" class="btn btn--ghost magnetic">
-            <svg width="18" height="18" aria-hidden="true"><use href="#i-in"/></svg>
+          <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener"
+            class="btn btn--ghost magnetic">
+            <svg width="18" height="18" aria-hidden="true">
+              <use href="#i-in" />
+            </svg>
             <span data-i18n="certs.empty3">Suivre mon parcours sur LinkedIn</span>
           </a>
         </div>
       </div>
     </section>
 
+    <!-- TikTok -->
+    <section class="tiktok" id="tiktok">
+      <div class="container">
+        <div class="tiktok__head">
+          <div>
+            <h2 class="h2" data-split data-i18n="tt.title">Sur <em>TikTok</em></h2>
+            <p class="tiktok__intro" data-i18n="tt.intro">Je partage aussi mes projets, mes découvertes en développement
+              et en cybersécurité, et les coulisses de mon parcours.</p>
+          </div>
+          <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank" rel="noopener"
+            class="btn btn--ghost magnetic">
+            <svg width="18" height="18" aria-hidden="true">
+              <use href="#i-tt" />
+            </svg>
+            <span data-i18n="tt.cta">Voir le profil @jean_emmvnuel667</span>
+          </a>
+        </div>
+        <div class="tiktok__grid" id="tiktokGrid"></div>
+      </div>
+    </section>
+
     <!-- Contact -->
     <section class="contact" id="contact">
       <div class="container contact__inner">
-        <h2 class="contact__title" data-split data-i18n="contact.title">Un projet <em>backend</em> ou une première mission <em>DevOps</em>&nbsp;?</h2>
-        <p class="contact__sub" data-i18n="contact.sub">Je suis opérationnel en backend et je cherche à mettre le DevOps en pratique&nbsp;: stage, alternance, freelance ou simple échange. Le plus rapide, c'est WhatsApp.</p>
+        <h2 class="contact__title" data-split data-i18n="contact.title">Un projet <em>web / backend</em> ou un défi
+          <em>cybersécurité</em>&nbsp;?
+        </h2>
+        <p class="contact__sub" data-i18n="contact.sub">Je suis opérationnel en développement backend et motivé par tout
+          ce qui touche à la cybersécurité et au DevOps&nbsp;: stage, alternance, freelance ou simple échange. Le plus
+          rapide, c'est WhatsApp.</p>
 
         <div class="contact__actions">
-          <a href="https://wa.me/2250704526437" target="_blank" rel="noopener" class="big-btn magnetic" aria-label="Écrire sur WhatsApp au 07 04 52 64 37" data-i18n-attr="aria-label:contact.waAria">
+          <a href="https://wa.me/2250714046235" target="_blank" rel="noopener" class="big-btn magnetic"
+            aria-label="Écrire sur WhatsApp au 07 04 52 64 37" data-i18n-attr="aria-label:contact.waAria">
             <span class="big-btn__inner">
-              <svg width="34" height="34" aria-hidden="true"><use href="#i-wa"/></svg>
+              <svg width="34" height="34" aria-hidden="true">
+                <use href="#i-wa" />
+              </svg>
               <span>WhatsApp</span>
             </span>
           </a>
           <ul class="contact__links">
             <li>
-              <a href="https://wa.me/2250704526437" target="_blank" rel="noopener" class="c-link">
-                <svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>
-                <span>+225 07 04 52 64 37</span>
+              <a href="https://wa.me/2250714046235" target="_blank" rel="noopener" class="c-link">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use href="#i-wa" />
+                </svg>
+                <span>+225 07 14 04 62 35</span>
               </a>
             </li>
             <li class="c-row">
               <a href="mailto:emmanuelahossi667@gmail.com" class="c-link">
-                <svg width="20" height="20" aria-hidden="true"><use href="#i-mail"/></svg>
+                <svg width="20" height="20" aria-hidden="true">
+                  <use href="#i-mail" />
+                </svg>
                 <span id="copyText">emmanuelahossi667@gmail.com</span>
               </a>
-              <button class="copy" id="copyMail" aria-label="Copier l'adresse e-mail" data-i18n-attr="aria-label:contact.copy">
-                <svg width="16" height="16" aria-hidden="true"><use href="#i-copy"/></svg>
+              <button class="copy" id="copyMail" aria-label="Copier l'adresse e-mail"
+                data-i18n-attr="aria-label:contact.copy">
+                <svg width="16" height="16" aria-hidden="true">
+                  <use href="#i-copy" />
+                </svg>
               </button>
             </li>
             <li>
               <a href="https://github.com/jean-emmvnuel" target="_blank" rel="noopener" class="c-link">
-                <svg width="20" height="20" aria-hidden="true"><use href="#i-gh"/></svg>
+                <svg width="20" height="20" aria-hidden="true">
+                  <use href="#i-gh" />
+                </svg>
                 <span>github.com/jean-emmvnuel</span>
               </a>
             </li>
             <li>
-              <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener" class="c-link">
-                <svg width="20" height="20" aria-hidden="true"><use href="#i-in"/></svg>
+              <a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener"
+                class="c-link">
+                <svg width="20" height="20" aria-hidden="true">
+                  <use href="#i-in" />
+                </svg>
                 <span>linkedin.com/in/jean-emmanuel-ahossi</span>
               </a>
             </li>
             <li>
               <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank" rel="noopener" class="c-link">
-                <svg width="20" height="20" aria-hidden="true"><use href="#i-tt"/></svg>
+                <svg width="20" height="20" aria-hidden="true">
+                  <use href="#i-tt" />
+                </svg>
                 <span>tiktok.com/@jean_emmvnuel667</span>
               </a>
             </li>
             <li>
               <a href="https://www.onbade.com/#/@J_Emmvnuel667" target="_blank" rel="noopener" class="c-link">
-                <svg width="20" height="20" aria-hidden="true"><use href="#i-ob"/></svg>
+                <svg width="20" height="20" aria-hidden="true">
+                  <use href="#i-ob" />
+                </svg>
                 <span>onbade.com/@J_Emmvnuel667</span>
               </a>
             </li>
             <li class="c-link c-link--static">
-              <svg width="20" height="20" aria-hidden="true"><use href="#i-pin"/></svg>
+              <svg width="20" height="20" aria-hidden="true">
+                <use href="#i-pin" />
+              </svg>
               <span>Abidjan, Côte d'Ivoire</span>
             </li>
           </ul>
@@ -507,17 +755,28 @@ $ <span class="blink">▍</span></code></pre>
   <footer class="footer">
     <div class="container footer__inner">
       <a href="#hero" class="footer__brand" aria-label="Retour en haut" data-i18n-attr="aria-label:footer.top">
-        <svg width="28" height="28" aria-hidden="true"><use href="#i-logo"/></svg>
+        <svg width="28" height="28" aria-hidden="true">
+          <use href="#i-logo" />
+        </svg>
         <span>© <span id="year"></span> Jean Emmanuel Ahossi</span>
       </a>
-      <p><a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener" class="link-line footer__in">LinkedIn</a> · <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank" rel="noopener" class="link-line footer__in">TikTok</a> · <a href="https://www.onbade.com/#/@J_Emmvnuel667" target="_blank" rel="noopener" class="link-line footer__in">On Bade</a></p>
-      <a href="#hero" class="link-line footer__top"><span data-i18n="footer.top">Retour en haut</span> <svg width="14" height="14" aria-hidden="true"><use href="#i-up"/></svg></a>
+      <p><a href="https://www.linkedin.com/in/jean-emmanuel-ahossi-44132a26b/" target="_blank" rel="noopener"
+          class="link-line footer__in">LinkedIn</a> · <a href="https://www.tiktok.com/@jean_emmvnuel667" target="_blank"
+          rel="noopener" class="link-line footer__in">TikTok</a> · <a href="https://www.onbade.com/#/@J_Emmvnuel667"
+          target="_blank" rel="noopener" class="link-line footer__in">On Bade</a></p>
+      <a href="#hero" class="link-line footer__top"><span data-i18n="footer.top">Retour en haut</span> <svg width="14"
+          height="14" aria-hidden="true">
+          <use href="#i-up" />
+        </svg></a>
     </div>
   </footer>
 
   <!-- Floating WhatsApp -->
-  <a href="https://wa.me/2250704526437" target="_blank" rel="noopener" class="wa-float" id="waFloat" aria-label="Écrire sur WhatsApp" data-i18n-attr="aria-label:contact.wa">
-    <svg width="26" height="26" aria-hidden="true"><use href="#i-wa"/></svg>
+  <a href="https://wa.me/2250714046235" target="_blank" rel="noopener" class="wa-float" id="waFloat"
+    aria-label="Écrire sur WhatsApp" data-i18n-attr="aria-label:contact.wa">
+    <svg width="26" height="26" aria-hidden="true">
+      <use href="#i-wa" />
+    </svg>
   </a>
 
   <script src="js/i18n.js"></script>
@@ -526,4 +785,5 @@ $ <span class="blink">▍</span></code></pre>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="js/main.js"></script>
 </body>
+
 </html>
